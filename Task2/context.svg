@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1570 1090" width="1570" height="1090" role="img">
+  <title id="title">Контекст медицинской системы «Медикаменте»</title>
+  <desc id="desc">Диаграмма C4 уровня контекста. Пациент, ресепшен и врач работают через медицинскую систему. Служба конфиденциальности проверяет доступ. После MVP система обменивается данными с лабораторией, бухгалтерией и аналитическим контуром.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" viewBox="0 0 7 7">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#405667" />
+    </marker>
+    <style>
+text {font-family: Arial, Helvetica, sans-serif; fill:#152f40}
+.heading {font-size:32px;font-weight:bold}
+.sub {font-size:17px;fill:#3e5667}
+.node {font-size:21px;font-weight:bold}
+.type {font-size:14px; fill:#325467}
+.body {font-size:17px}
+.link {font-size:16px;fill:#263f50}
+.group {font-size:16px;font-weight:bold;fill:#135478}
+</style>
+  </defs>
+  <rect x="0" y="0" width="1570" height="1090" fill="#fff" />
+  <text x="30" y="46" text-anchor="start" class="heading">Медицинская система «Медикаменте»</text>
+  <text x="30" y="75" text-anchor="start" class="sub">C4 · Диаграмма контекста. Сплошная связь действует в MVP, пунктирная появляется после него.</text>
+  <rect x="30" y="106" width="284" height="82" rx="10" fill="#e2f0f8" stroke="#4f7892" stroke-width="1.6" />
+  <text x="48" y="134" text-anchor="start" class="node">Пациент</text>
+  <text x="48" y="156" text-anchor="start" class="type">Человек</text>
+  <rect x="350" y="106" width="288" height="82" rx="10" fill="#e2f0f8" stroke="#4f7892" stroke-width="1.6" />
+  <text x="368" y="134" text-anchor="start" class="node">Сотрудник ресепшена</text>
+  <text x="368" y="156" text-anchor="start" class="type">Человек</text>
+  <rect x="673" y="106" width="291" height="82" rx="10" fill="#e2f0f8" stroke="#4f7892" stroke-width="1.6" />
+  <text x="691" y="134" text-anchor="start" class="node">Врач</text>
+  <text x="691" y="156" text-anchor="start" class="type">Человек</text>
+  <rect x="1140" y="106" width="400" height="82" rx="10" fill="#e2f0f8" stroke="#4f7892" stroke-width="1.6" />
+  <text x="1158" y="134" text-anchor="start" class="node">Ответственный за доступ</text>
+  <text x="1158" y="156" text-anchor="start" class="type">Человек · служба ИБ</text>
+  <line x1="54" y1="188" x2="54" y2="295" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="66" y="228" text-anchor="start" class="link">Записывается на портале,</text>
+  <text x="66" y="250" text-anchor="start" class="link">видит свои записи.</text>
+  <line x1="374" y1="188" x2="374" y2="295" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="386" y="218" text-anchor="start" class="link">Ведёт расписание филиала.</text>
+  <text x="386" y="240" text-anchor="start" class="link">За сутки напоминает о приёме</text>
+  <text x="386" y="262" text-anchor="start" class="link">пациенту и врачу.</text>
+  <line x1="697" y1="188" x2="697" y2="295" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="709" y="218" text-anchor="start" class="link">Получает расписание приёма.</text>
+  <text x="709" y="240" text-anchor="start" class="link">Читает карту назначенного</text>
+  <text x="709" y="262" text-anchor="start" class="link">ему пациента.</text>
+  <line x1="1164" y1="188" x2="1164" y2="295" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <text x="1176" y="218" text-anchor="start" class="link">Настраивает правила и сроки.</text>
+  <text x="1176" y="240" text-anchor="start" class="link">Получает сигналы об отказах</text>
+  <text x="1176" y="262" text-anchor="start" class="link">и массовых чтениях.</text>
+  <rect x="30" y="295" width="934" height="258" rx="10" fill="#e5f3fa" stroke="#14577a" stroke-width="2.2" />
+  <text x="48" y="323" text-anchor="start" class="node">Медицинская система клиники</text>
+  <text x="48" y="345" text-anchor="start" class="type">Проектируемая программная система · MVP и развитие</text>
+  <text x="49" y="380" text-anchor="start" class="group">MVP · запись на приём</text>
+  <text x="49" y="405" text-anchor="start" class="body">Портал пациента и рабочее место ресепшена используют одно расписание.</text>
+  <text x="49" y="430" text-anchor="start" class="body">CRM хранит контакты, расписание — идентификатор пациента, врача, филиал и время.</text>
+  <text x="49" y="455" text-anchor="start" class="body">Клинический домен хранит карту отдельно. Кассиру доступны сумма и номер счёта.</text>
+  <text x="49" y="482" text-anchor="start" class="group">Через год · мобильная запись и автоматические напоминания</text>
+  <text x="49" y="503" text-anchor="start" class="body">В приложении пациент выбирает слот, записывается, видит свои анализы, заключения и договор.</text>
+  <text x="49" y="524" text-anchor="start" class="body">Уведомления нейтральны. Робот принимает ответ после проверки одноразового кода из ЛК.</text>
+  <text x="49" y="545" text-anchor="start" class="body">При подтверждении или отмене через приложение или робота ресепшен получает новый статус.</text>
+  <rect x="1140" y="295" width="400" height="258" rx="10" fill="#e9f4ed" stroke="#527c63" stroke-width="1.6" />
+  <text x="1158" y="323" text-anchor="start" class="node">Служба конфиденциальности</text>
+  <text x="1158" y="345" text-anchor="start" class="type">Поддерживающая программная система</text>
+  <text x="1158" y="373" text-anchor="start" class="body">Проверяет роль, филиал, связь с пациентом,</text>
+  <text x="1158" y="397" text-anchor="start" class="body">цель обработки и теги полей. По умолчанию</text>
+  <text x="1158" y="421" text-anchor="start" class="body">доступ закрыт. Ведёт реестр оснований.</text>
+  <text x="1158" y="445" text-anchor="start" class="body">Запрос пациента блокирует обработки,</text>
+  <text x="1158" y="469" text-anchor="start" class="body">для которых прекратилось основание.</text>
+  <text x="1158" y="493" text-anchor="start" class="body">Назначает удаление по сроку. Журналирует</text>
+  <text x="1158" y="517" text-anchor="start" class="body">чтение и выгрузки без содержимого карт.</text>
+  <line x1="964" y1="415" x2="1140" y2="415" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <text x="1051" y="369" text-anchor="middle" class="link">Объект, цель, теги →</text>
+  <text x="1051" y="446" text-anchor="middle" class="link">← Решение и</text>
+  <text x="1051" y="469" text-anchor="middle" class="link">допустимые поля</text>
+  <line x1="54" y1="553" x2="54" y2="665" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5" marker-start="url(#arrow)" />
+  <text x="66" y="600" text-anchor="start" class="link">Направление, код анализа</text>
+  <text x="66" y="622" text-anchor="start" class="link">и токен заказа ↔ результат.</text>
+  <line x1="374" y1="553" x2="374" y2="665" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5" marker-start="url(#arrow)" />
+  <text x="386" y="600" text-anchor="start" class="link">Номер счёта и сумма ↔</text>
+  <text x="386" y="622" text-anchor="start" class="link">статус оплаты.</text>
+  <line x1="717" y1="553" x2="717" y2="665" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5" />
+  <text x="729" y="600" text-anchor="start" class="link">Разрешённые поля, теги</text>
+  <text x="729" y="622" text-anchor="start" class="link">и источник данных.</text>
+  <rect x="30" y="665" width="289" height="173" rx="10" fill="#f4f6f7" stroke="#69808d" stroke-width="1.6" />
+  <text x="48" y="693" text-anchor="start" class="node">Лаборатория</text>
+  <text x="48" y="715" text-anchor="start" class="type">Внешняя программная система</text>
+  <text x="48" y="745" text-anchor="start" class="body">API принимает заказы.</text>
+  <text x="48" y="769" text-anchor="start" class="body">Токен привязан к заказу</text>
+  <text x="48" y="793" text-anchor="start" class="body">и лаборатории. Система</text>
+  <text x="48" y="817" text-anchor="start" class="body">сверяет их при ответе.</text>
+  <rect x="350" y="665" width="300" height="173" rx="10" fill="#f4f6f7" stroke="#69808d" stroke-width="1.6" />
+  <text x="368" y="693" text-anchor="start" class="node">1С и касса</text>
+  <text x="368" y="715" text-anchor="start" class="type">Внешняя для проекта система</text>
+  <text x="368" y="745" text-anchor="start" class="body">Платёжный шлюз клиники</text>
+  <text x="368" y="769" text-anchor="start" class="body">передаёт операции в учёт.</text>
+  <text x="368" y="793" text-anchor="start" class="body">Назначения и диагнозы</text>
+  <text x="368" y="817" text-anchor="start" class="body">остаются в клинике.</text>
+  <rect x="685" y="665" width="427" height="215" rx="10" fill="#e9f4ed" stroke="#527c63" stroke-width="1.6" />
+  <text x="703" y="693" text-anchor="start" class="node">Защищённый аналитический контур</text>
+  <text x="703" y="715" text-anchor="start" class="type">Система аналитики · озеро данных</text>
+  <text x="703" y="745" text-anchor="start" class="body">Загрузка в закрытую зону, затем удаление</text>
+  <text x="703" y="769" text-anchor="start" class="body">прямых идентификаторов и обобщение</text>
+  <text x="703" y="793" text-anchor="start" class="body">редких признаков. Витрины BI скрывают</text>
+  <text x="703" y="817" text-anchor="start" class="body">малые группы. Для ML и LLM выгрузка</text>
+  <text x="703" y="841" text-anchor="start" class="body">разрешена после проверки риска повторной</text>
+  <text x="703" y="865" text-anchor="start" class="body">идентификации и цели использования.</text>
+  <rect x="1240" y="665" width="300" height="173" rx="10" fill="#f4f6f7" stroke="#69808d" stroke-width="1.6" />
+  <text x="1258" y="693" text-anchor="start" class="node">Файловый архив</text>
+  <text x="1258" y="715" text-anchor="start" class="type">Существующая система хранения</text>
+  <text x="1258" y="745" text-anchor="start" class="body">Excel и сканы на общем</text>
+  <text x="1258" y="769" text-anchor="start" class="body">диске. В озеро загружают</text>
+  <text x="1258" y="793" text-anchor="start" class="body">только согласованные</text>
+  <text x="1258" y="817" text-anchor="start" class="body">выборки из Excel.</text>
+  <line x1="1240" y1="740" x2="1112" y2="740" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5" />
+  <text x="1176" y="715" text-anchor="middle" class="link">Выборки</text>
+  <text x="1176" y="768" text-anchor="middle" class="link">по списку</text>
+  <rect x="685" y="975" width="427" height="81" rx="10" fill="#e2f0f8" stroke="#4f7892" stroke-width="1.6" />
+  <text x="703" y="1003" text-anchor="start" class="node">Бизнес-аналитик</text>
+  <text x="703" y="1025" text-anchor="start" class="type">Человек · доступ к витринам по цели</text>
+  <line x1="717" y1="975" x2="717" y2="880" stroke="#405667" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 5" marker-start="url(#arrow)" />
+  <text x="729" y="918" text-anchor="start" class="link">Запрашивает отчёт или набор для модели.</text>
+  <text x="729" y="940" text-anchor="start" class="link">Получает разрешённую витрину.</text>
+  <rect x="1140" y="975" width="400" height="81" rx="10" fill="#f4f6f7" stroke="#69808d" stroke-width="1.6" />
+  <text x="1158" y="1003" text-anchor="start" class="node">Контроль релизов и доступа</text>
+  <text x="1158" y="1025" text-anchor="start" class="type">Поддерживающая программная система</text>
+  <path d="M1540 425 H1555 V1015 H1540" fill="none" stroke="#405667" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+  <text x="1140" y="900" text-anchor="start" class="link">Блокирует релиз, если API раскрыл поле</text>
+  <text x="1140" y="923" text-anchor="start" class="link">с запрещённым тегом. Передаёт службе ИБ</text>
+  <text x="1140" y="946" text-anchor="start" class="link">сигналы о нарушениях и аномалиях доступа.</text>
+</svg>

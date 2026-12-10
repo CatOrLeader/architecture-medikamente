@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Узкие места при миграции" id="migration">
+    <mxGraphModel dx="1650" dy="680" grid="1" gridSize="10" guides="1" page="1" pageScale="1" pageWidth="1650" pageHeight="680" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="Медикаменте · Узкие места при миграции" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;fontSize=28;fontStyle=1;">
+          <mxGeometry as="geometry" x="30" y="10" width="1400" height="45" />
+        </mxCell>
+        <mxCell id="spine" parent="1" edge="1" style="endArrow=block;endFill=1;strokeWidth=5;strokeColor=#164861;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="354" />
+            <mxPoint as="targetPoint" x="1390" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="effect" parent="1" vertex="1" value="Задержки и сбои&#10;при записи, оплате&#10;и выдаче результатов" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=12;fillColor=#164861;strokeColor=#164861;fontColor=#ffffff;align=center;fontSize=19;fontStyle=1;">
+          <mxGeometry as="geometry" x="1393" y="300" width="242" height="108" />
+        </mxCell>
+        <mxCell id="infra-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="273" y="114" />
+            <mxPoint as="targetPoint" x="453" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra-label" parent="1" vertex="1" value="Инфраструктура" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="173" y="76" width="200" height="38" />
+        </mxCell>
+        <mxCell id="infra-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="180" />
+            <mxPoint as="targetPoint" x="322.5" y="180" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra-cause1" parent="1" vertex="1" value="Сканы и 1С делят диск" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="28" y="145" width="284.5" height="32" />
+        </mxCell>
+        <mxCell id="infra-h3" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="237" />
+            <mxPoint as="targetPoint" x="365.25" y="237" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra-cause3" parent="1" vertex="1" value="Отказ единственного Windows Server" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="28" y="202" width="327.25" height="32" />
+        </mxCell>
+        <mxCell id="infra-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="294" />
+            <mxPoint as="targetPoint" x="408.0" y="294" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="infra-cause2" parent="1" vertex="1" value="Филиал теряет связь с офисом" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="28" y="259" width="370.0" height="32" />
+        </mxCell>
+        <mxCell id="data-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="718" y="114" />
+            <mxPoint as="targetPoint" x="898" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data-label" parent="1" vertex="1" value="Данные" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="618" y="76" width="200" height="38" />
+        </mxCell>
+        <mxCell id="data-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="473" y="194" />
+            <mxPoint as="targetPoint" x="778.0" y="194" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data-cause1" parent="1" vertex="1" value="Дубли пациентов в Excel" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="473" y="159" width="295.0" height="32" />
+        </mxCell>
+        <mxCell id="data-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="473" y="284" />
+            <mxPoint as="targetPoint" x="845.5" y="284" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="data-cause2" parent="1" vertex="1" value="Сканы без привязки к пациенту" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="473" y="249" width="362.5" height="32" />
+        </mxCell>
+        <mxCell id="integr-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1163" y="114" />
+            <mxPoint as="targetPoint" x="1343" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integr-label" parent="1" vertex="1" value="Интеграции" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="1063" y="76" width="200" height="38" />
+        </mxCell>
+        <mxCell id="integr-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="918" y="194" />
+            <mxPoint as="targetPoint" x="1223.0" y="194" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integr-cause1" parent="1" vertex="1" value="ККМ не вернула статус чека" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="918" y="159" width="295.0" height="32" />
+        </mxCell>
+        <mxCell id="integr-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="918" y="284" />
+            <mxPoint as="targetPoint" x="1290.5" y="284" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="integr-cause2" parent="1" vertex="1" value="Портал ждёт ответа лаборатории" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="918" y="249" width="362.5" height="32" />
+        </mxCell>
+        <mxCell id="apps-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="273" y="594" />
+            <mxPoint as="targetPoint" x="453" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apps-label" parent="1" vertex="1" value="Приложения" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="173" y="594" width="200" height="38" />
+        </mxCell>
+        <mxCell id="apps-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="514" />
+            <mxPoint as="targetPoint" x="333.0" y="514" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apps-cause1" parent="1" vertex="1" value="Две заявки на один слот" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="28" y="479" width="295.0" height="32" />
+        </mxCell>
+        <mxCell id="apps-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="28" y="424" />
+            <mxPoint as="targetPoint" x="400.5" y="424" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apps-cause2" parent="1" vertex="1" value="Выгрузка BI нагружает рабочую БД" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="28" y="389" width="362.5" height="32" />
+        </mxCell>
+        <mxCell id="people-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="718" y="594" />
+            <mxPoint as="targetPoint" x="898" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="people-label" parent="1" vertex="1" value="Персонал" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="618" y="594" width="200" height="38" />
+        </mxCell>
+        <mxCell id="people-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="473" y="514" />
+            <mxPoint as="targetPoint" x="778.0" y="514" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="people-cause1" parent="1" vertex="1" value="Двойной ввод в период перехода" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="473" y="479" width="295.0" height="32" />
+        </mxCell>
+        <mxCell id="people-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="473" y="424" />
+            <mxPoint as="targetPoint" x="845.5" y="424" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="people-cause2" parent="1" vertex="1" value="Нет подмены для администратора" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="473" y="389" width="362.5" height="32" />
+        </mxCell>
+        <mxCell id="cutover-rib" parent="1" edge="1" style="endArrow=none;endFill=1;strokeWidth=3;strokeColor=#37677f;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1163" y="594" />
+            <mxPoint as="targetPoint" x="1343" y="354" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cutover-label" parent="1" vertex="1" value="Переключение" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;rounded=1;arcSize=18;fillColor=#dcecf4;strokeColor=#4683a0;align=center;fontSize=20;fontStyle=1;">
+          <mxGeometry as="geometry" x="1063" y="594" width="200" height="38" />
+        </mxCell>
+        <mxCell id="cutover-h1" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="918" y="514" />
+            <mxPoint as="targetPoint" x="1223.0" y="514" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cutover-cause1" parent="1" vertex="1" value="Правки в Excel после выгрузки" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="918" y="479" width="295.0" height="32" />
+        </mxCell>
+        <mxCell id="cutover-h2" parent="1" edge="1" style="endArrow=classic;endFill=1;strokeWidth=1.8;strokeColor=#56829a;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="918" y="424" />
+            <mxPoint as="targetPoint" x="1290.5" y="424" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cutover-cause2" parent="1" vertex="1" value="При откате теряются новые записи" style="fontFamily=Arial;fontColor=#172f3d;verticalAlign=middle;text;strokeColor=none;fillColor=none;align=left;spacingLeft=4;fontSize=17;">
+          <mxGeometry as="geometry" x="918" y="389" width="362.5" height="32" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
